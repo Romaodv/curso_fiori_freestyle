@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "4.0"
+metadata:
+  name: zbsploadappgro
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          url: https://s4hana2023.numenit.com:44301
+          client: '100'
+        app:
+          name: ZBSP_LOAD_GRO
+          package: ZTREINAMENTO_GRO
+          transport: S4HK908872
+        exclude:
+          - /test/

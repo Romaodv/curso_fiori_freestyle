@@ -1,0 +1,24 @@
+{
+  "generationParameters": {
+    "generationDate": "Sat Apr 11 2026 11:36:06 GMT-0300 (Brasilia Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://s4hana2023.numenit.com:44301/sap/opu/odata4/sap/zsb_loadapp_gro/srvd/sap/zsd_loadapp_gro/0001/",
+    "appName": "zbsp_loadappgro",
+    "appTitle": "Carregamento",
+    "appDescription": "Carregamento",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.0",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.22.0",
+    "template": "Basic V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```",
+    "valueHelpDownloaded": true
+  }
+}

@@ -1,0 +1,45 @@
+<mvc:View
+    xmlns:core="sap.ui.core"
+    controllerName="zbsploadappgro.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+>
+    <Page
+        id="page1"
+        title="{i18n>title}"
+    >
+        <Input placeholder="Buscar veículo" liveChange="onLiveChangeVeic"/>
+        <Table items="{path: '/ZI_VEICULOS_GRO'}" id="tbVeic">
+            <columns>
+                <!-- Coluna 1 -->
+                <Column>
+                    <Text text="" />
+                </Column>
+
+                <!-- Coluna 2
+                <Column >
+                    <Text text="Placa"></Text>
+                </Column> -->
+            </columns>
+
+            <items>
+                <ColumnListItem type="Active" press="onPressVeic">
+                    <cells>
+                        <HBox>
+                            <core:Icon
+                                src="sap-icon://shipping-status"
+                                class="sapUiSmallMarginEnd sapUiSmallMarginTop"
+                            />
+                            <ObjectIdentifier
+                                title="{Placa} - {Modelo}"
+                                text="Capacidade {Capacidade}t"
+                            />
+                        </HBox>
+                        <!-- <Text text="{Modelo}"></Text> -->
+                        <!-- <Text text="{Placa}"></Text> -->
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+    </Page>
+</mvc:View>
